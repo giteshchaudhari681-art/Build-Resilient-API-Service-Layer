@@ -100,4 +100,4 @@ Then refactor page components so they manage UI state only and never reach into 
 ## Verification Notes
 
 - Local app verified with Vite at `http://127.0.0.1:5173` before refactor.
-- Deployment URL: pending
+- Production deployment: `https://build-resilient-api-service-layer-d.vercel.app`
